@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am currently studying Bachelors of Engineering in the stream of Electronics and communication Engineering at Karpagam Institute of Technology.<br>And I also studying Data Structures and Algorithms.<br>
+I am completed my Bachelors of Engineering in the stream of Electronics and communication Engineering at Karpagam Institute of Technology.<br>ANd I am currently studying Data Analytics.<br>
 
 
 ## 🌐 Socials:
