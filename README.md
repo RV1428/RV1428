@@ -1,5 +1,5 @@
 # 💫 About Me:
-I am completed my Bachelors of Engineering in the stream of Electronics and communication Engineering at Karpagam Institute of Technology.<br>ANd I am currently studying Data Analytics.<br>
+I have completed my Bachelors of Engineering in the stream of Electronics and communication Engineering at Karpagam Institute of Technology.<br>ANd I am currently studying Data Analytics.<br>
 
 
 ## 🌐 Socials:
